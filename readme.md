@@ -270,9 +270,3 @@ Track your link clicks and see how your audience interacts with your content.
   <strong>Platform:</strong> <a href="https://lizefy.com">lizefy.com</a><br/>
   <strong>Support:</strong> <a href="mailto:hi@lizefy.com">hi@lizefy.com</a>
 </p>
-
-<p align="center">
-  <strong>Founder:</strong> Abhishek Bharti<br/>
-  <strong>Email:</strong> <a href="mailto:abhishekxbharti@gmail.com">abhishekxbharti@gmail.com</a><br/>
-  <strong>Website:</strong> <a href="https://abhishekxbharti.com">abhishekxbharti.com</a>
-</p>
